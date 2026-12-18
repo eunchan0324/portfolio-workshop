@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="불편을 기술로 해결하는 개발자 신은찬의 포트폴리오">
+  <title>신은찬 | 개발자 포트폴리오</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container" aria-label="주요 메뉴">
+      <a class="site-name" href="#intro">신은찬</a>
+      <a href="#projects">프로젝트</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. 소개 -->
+    <section id="intro" class="intro">
+      <div class="container">
+        <!-- 사진을 추가하려면 아래 주석을 풀고 파일 경로를 바꾸세요.
+        <img class="intro-photo" src="profile.jpg" alt="신은찬 프로필 사진">
+        -->
+        <h1>
+          안녕하세요, 저는<br>
+          <span class="highlight">불편을 기술로 해결하는</span><br>
+          개발자 신은찬입니다.
+        </h1>
+        <a class="button" href="#projects">프로젝트 보기 <span aria-hidden="true">↓</span></a>
+
+        <!-- 첫 화면에서 바로 보이는 핵심 요약. 누르면 해당 프로젝트로 이동 -->
+        <ul class="summary">
+          <li>
+            <a class="tile" href="#beautiful-bible">
+              <strong>실사용자 114명</strong>
+              <span>교회 성경책 서비스를 기획하고 개발해 운영</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile" href="#axia">
+              <strong>RAG · 임베딩 연동</strong>
+              <span>AI 면접 코칭 서비스의 백엔드 개발</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2. 프로젝트 -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>프로젝트</h2>
+
+        <!-- 2-1. Beautiful-Bible -->
+        <article id="beautiful-bible" class="project">
+          <header class="tile tile-wide tile-title">
+            <h3>Beautiful-Bible</h3>
+            <p>실제 교회 사용자를 대상으로 만든 성경책 서비스</p>
+          </header>
+          <section class="tile tile-accent">
+            <h4>성과</h4>
+            <p class="big">114명</p>
+            <p>교인 대상으로 실 서비스 운영</p>
+          </section>
+          <section class="tile">
+            <h4>맡은 역할</h4>
+            <p class="lead">기획 / 개발</p>
+            <p>2인 프로젝트, 디자이너 1명과 협업</p>
+          </section>
+          <section class="tile tile-wide">
+            <h4>회고</h4>
+            <p class="lead">많은 요구사항 중 우선순위를 정하는 일이 중요하다는 것을 깨달았습니다.</p>
+            <p>
+              사람들은 각자 원하는 기능이 달랐고, 1인 개발의 리소스 한계를 잘 파악해서
+              우선순위를 정하는 것이 중요했습니다.
+            </p>
+          </section>
+        </article>
+
+        <!-- 2-2. AXIA AI Tutor -->
+        <article id="axia" class="project">
+          <header class="tile tile-wide tile-title">
+            <h3>AXIA AI Tutor</h3>
+            <p>AI 면접 코칭 서비스</p>
+          </header>
+          <section class="tile tile-tint">
+            <h4>연동한 AI 기술</h4>
+            <p class="big">RAG<br>임베딩</p>
+          </section>
+          <section class="tile">
+            <h4>맡은 역할</h4>
+            <p class="lead">백엔드 개발</p>
+            <p>4인 팀 프로젝트</p>
+          </section>
+          <section class="tile tile-wide">
+            <h4>회고</h4>
+            <p class="lead">AI 관련 기술(RAG, 임베딩)을 백엔드 서버와 연동하는 경험이 인상 깊었습니다.</p>
+          </section>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

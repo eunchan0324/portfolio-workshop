@@ -1,0 +1,292 @@
+:root {
+  --text: #16211d;
+  --text-sub: #55625d;
+  --accent: #0b6b4f;
+  --accent-dark: #07503b;
+  --accent-tint: #dcede6;
+  --bg: #f1f5f3;
+  --tile: #ffffff;
+  --header-height: 60px;
+  --gap: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 버튼을 누르면 부드럽게 스크롤. 고정 헤더 높이만큼 여유를 둔다 */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--header-height);
+}
+
+body {
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 상단 메뉴 */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--bg);
+}
+
+.site-header nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--header-height);
+}
+
+.site-header a {
+  padding: 8px 0;
+  font-weight: 600;
+  color: var(--text-sub);
+}
+
+.site-header a:hover,
+.site-header .site-name {
+  color: var(--text);
+}
+
+.site-header .site-name {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+/* 공통 타일 */
+.tile {
+  display: block;
+  padding: 28px;
+  border-radius: 20px;
+  background: var(--tile);
+}
+
+/* 1. 소개 */
+.intro {
+  display: flex;
+  align-items: center;
+  min-height: calc(100vh - var(--header-height));
+  padding: 40px 0 56px;
+}
+
+.intro-photo {
+  display: block;
+  width: 112px;
+  height: 112px;
+  margin-bottom: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.intro h1 {
+  font-size: clamp(1.875rem, 6.4vw, 4rem);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+}
+
+.highlight {
+  color: var(--accent);
+}
+
+.button {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 15px 28px;
+  border-radius: 14px;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: var(--accent);
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background: var(--accent-dark);
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+  margin-top: 64px;
+  list-style: none;
+}
+
+.summary .tile {
+  height: 100%;
+  padding: 24px 28px;
+  transition: background-color 0.2s;
+}
+
+.summary .tile:hover {
+  background: var(--accent-tint);
+}
+
+.summary strong {
+  display: block;
+  font-size: 1.375rem;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.summary span {
+  color: var(--text-sub);
+}
+
+/* 2. 프로젝트 */
+.projects {
+  min-height: 100vh;
+  padding: 48px 0 96px;
+}
+
+.projects h2 {
+  margin-bottom: 28px;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+.project {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gap);
+  scroll-margin-top: 16px;
+}
+
+.project + .project {
+  margin-top: 64px;
+}
+
+.tile-wide {
+  grid-column: span 2;
+}
+
+.tile-title {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 208px;
+}
+
+.tile-title h3 {
+  margin-bottom: 6px;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.tile-title p {
+  font-size: 1.125rem;
+}
+
+.project p {
+  color: var(--text-sub);
+}
+
+.project h4 {
+  margin-bottom: 10px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.project .lead {
+  margin-bottom: 6px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.project .big {
+  margin-bottom: 8px;
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--accent-dark);
+}
+
+.tile-tint {
+  background: var(--accent-tint);
+}
+
+.tile-accent {
+  background: var(--accent);
+}
+
+.project .tile-accent h4,
+.project .tile-accent p {
+  color: #ffffff;
+}
+
+.project .tile-accent .big {
+  font-size: 3.5rem;
+}
+
+@media (max-width: 720px) {
+  :root {
+    --gap: 12px;
+  }
+
+  .tile,
+  .summary .tile {
+    padding: 22px;
+  }
+
+  .summary,
+  .project {
+    grid-template-columns: 1fr;
+  }
+
+  .summary {
+    margin-top: 48px;
+  }
+
+  .tile-wide {
+    grid-column: auto;
+  }
+
+  .tile-title {
+    min-height: 0;
+  }
+
+  .project + .project {
+    margin-top: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
